@@ -30,7 +30,7 @@ window.rehearsalProgram = {
         },
         {
           "type": "say",
-          "text": "Because Blue Owl splits healthcare into three groups, and you have to add them up yourself. That’s the problem. This fund has about 35 billion dollars invested. Every dot is one investment, 493 of them. They’re all in one long report, and to answer a question like mine, you dig through it yourself. See the two dark blue dots? Same company, borrowed twice. Peter will come back to that."
+          "text": "Because Blue Owl splits healthcare into three groups, and you have to add them up yourself. That’s the problem. Quick note: Blue Owl isn’t actually a bank. It’s an investment firm, and this is one of its private credit funds, Blue Owl Credit Income Corp. Investors own shares, the fund lends the money out, and the interest comes back to them. This fund has about 35 billion dollars invested. Every dot is one investment, 493 of them, all buried in one long report. See the two dark blue dots? Same company, borrowed twice. Peter will come back to that."
         },
         {
           "type": "handoff",
