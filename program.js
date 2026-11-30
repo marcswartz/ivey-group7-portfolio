@@ -31,10 +31,6 @@ window.rehearsalProgram = {
         {
           "type": "say",
           "text": "Because Blue Owl splits healthcare into three groups, and you have to add them up yourself. That’s the problem. Quick note: Blue Owl isn’t actually a bank. It’s an investment firm, and this is one of its private credit funds, Blue Owl Credit Income Corp. Investors own shares, the fund lends the money out, and the interest comes back to them. This fund has about 35 billion dollars invested. Every dot is one investment, 493 of them, all buried in one long report. See the two dark blue dots? Same company, borrowed twice. Peter will come back to that."
-        },
-        {
-          "type": "handoff",
-          "text": "Charles, what did we hear in the interviews that shaped this?"
         }
       ]
     },
@@ -47,11 +43,11 @@ window.rehearsalProgram = {
       "parts": [
         {
           "type": "cue",
-          "text": "When Louis hands over to Charles, Ken shows slide 3."
+          "text": "On Charles’s “Before we built anything,” Ken shows slide 3."
         },
         {
           "type": "say",
-          "text": "Louis spoke to two people who work in credit. The investor had to explain a loan’s risks to an investment committee, often with very little time to read the agreement. The banking analyst kept going back to the original documents because the wording changed from borrower to borrower. Those interviews were about loan protections in structured credit. When we looked at Blue Owl, we wanted the person using our tool to be able to explain an answer and check where it came from."
+          "text": "Before we built anything, Louis interviewed two people who work in credit. The investor had to explain a loan’s risks to an investment committee, often with very little time to read the agreement. The banking analyst kept going back to the original documents because the wording changed from borrower to borrower. Those interviews were about loan protections in structured credit. When we looked at Blue Owl, we wanted the person using our tool to be able to explain an answer and check where it came from."
         }
       ]
     },
@@ -69,10 +65,6 @@ window.rehearsalProgram = {
         {
           "type": "say",
           "text": "Here’s what that looks like. If I tell you a loan is half a percent, you’re probably going to ask, “Half a percent of what?” So the explorer says what the percentage measures. And if somebody across the table asks where we got it, the link on the right takes us to the filing. For Covetrus, both loans are on page 16."
-        },
-        {
-          "type": "handoff",
-          "text": "Jason, why did we build this around the decision to buy?"
         }
       ]
     },
@@ -85,11 +77,11 @@ window.rehearsalProgram = {
       "parts": [
         {
           "type": "cue",
-          "text": "As Charles names Jason, Ken shows slide 5."
+          "text": "On Jason’s “Then we had to decide,” Ken shows slide 5."
         },
         {
           "type": "say",
-          "text": "We had a few options. The industry table already gives you a sector total, but you still have to find the borrowers yourself. We’d also built a walkthrough for withdrawals. That would help me get money out after I’d bought the fund. We wanted to help with the decision before that. The holdings explorer let us answer a question someone would ask before buying, using figures we could actually check."
+          "text": "Then we had to decide when an investor needs this most. We had a few options. The industry table already gives you a sector total, but you still have to find the borrowers yourself. We’d also built a walkthrough for withdrawals. That would help me get money out after I’d bought the fund. We wanted to help with the decision before that. The holdings explorer let us answer a question someone would ask before buying, using figures we could actually check."
         }
       ]
     },
@@ -102,15 +94,11 @@ window.rehearsalProgram = {
       "parts": [
         {
           "type": "cue",
-          "text": "On “The screen on the left,” Ken advances to slide 6. Keep this slide up through Jason’s handoff."
+          "text": "On “The screen on the left,” Ken advances to slide 6. Keep this slide up until Parum says “bring up healthcare.”"
         },
         {
           "type": "say",
           "text": "The screen on the left was our starting point. It tells me healthcare providers make up 14.2% of the fund. When we tried it ourselves, we still couldn’t say how big an individual loan was or when it came due. That’s why we added the view on the right. Now I can see the amount, who gets paid first, and the due date for each loan."
-        },
-        {
-          "type": "handoff",
-          "text": "Parum, if you were buying the fund, how much healthcare would you count?"
         }
       ]
     },
@@ -123,7 +111,7 @@ window.rehearsalProgram = {
       "parts": [
         {
           "type": "say",
-          "text": "I’d count more than providers. Ken, can you bring up healthcare?"
+          "text": "So back to Louis’s question. If I’m buying this fund, I’d count more than providers. Let’s bring up healthcare."
         },
         {
           "type": "cue",
@@ -148,10 +136,6 @@ window.rehearsalProgram = {
         {
           "type": "say",
           "text": "Here’s what I counted. Blue Owl lists pharmaceuticals separately, so I left it out. Someone who wanted a broader definition could add it. At least now my adviser and I can see exactly what went into that number."
-        },
-        {
-          "type": "handoff",
-          "text": "Peter, who’s behind that providers number?"
         }
       ]
     },
@@ -164,7 +148,7 @@ window.rehearsalProgram = {
       "parts": [
         {
           "type": "say",
-          "text": "Take Covetrus. It’s one of the companies in that providers group. Let’s look it up."
+          "text": "Behind that 14.2% for providers are real companies. Take Covetrus. Let’s look it up."
         },
         {
           "type": "cue",
@@ -198,10 +182,6 @@ window.rehearsalProgram = {
         {
           "type": "say",
           "text": "Now look at the dates. The smaller loan at the top comes due in October 2029. The 160 million dollar loan underneath runs to October 2030. It also has a second lien. If the lenders have to claim the pledged collateral, the first lien gets paid ahead of it. So if I’m explaining this borrower to someone, the detail I’d lead with is that most of our exposure sits in the later loan, behind the first lien."
-        },
-        {
-          "type": "handoff",
-          "text": "Ken, is that just Covetrus, or do a lot of the provider loans come due around the same time?"
         }
       ]
     },
@@ -214,7 +194,7 @@ window.rehearsalProgram = {
       "parts": [
         {
           "type": "say",
-          "text": "Let’s look at the rest of the provider loans. I’ll pull up the maturity schedule."
+          "text": "That’s one borrower. The bigger question is whether a lot of provider loans come due around the same time. I’ll pull up the maturity schedule."
         },
         {
           "type": "cue",
@@ -252,10 +232,6 @@ window.rehearsalProgram = {
         {
           "type": "say",
           "text": "That gives me a question for the fund manager. Worldwide Clinical Trials is the biggest position here, at about 359 million dollars. Which borrowers are you watching for refinancing, and why? They could repay early. And if I want to know when I can take my money out, that’s a separate question about the fund’s withdrawal terms."
-        },
-        {
-          "type": "handoff",
-          "text": "Qail, how would we find out whether an adviser could do this without us?"
         }
       ]
     },
@@ -268,15 +244,15 @@ window.rehearsalProgram = {
       "parts": [
         {
           "type": "cue",
-          "text": "As Ken names Qail, Ken advances to slide 12 and stays on the Zoom share."
+          "text": "On Qail’s “That’s what the explorer can do,” Ken advances to slide 12 and stays on the Zoom share."
         },
         {
           "type": "say",
-          "text": "I’d give advisers the same question we just worked through, but switch the industry to insurance. One group gets the filing. The other gets the explorer with the filing links. Can they tell us how much of the fund is in insurance, find the exposure to one borrower, and show where their answer came from? We’d record the first answer they give without help and how long it took."
+          "text": "That’s what the explorer can do when we drive it. What we don’t know yet is whether an adviser could do it alone. To find out, I’d give advisers the same question we just worked through, but switch the industry to insurance. One group gets the filing. The other gets the explorer with the filing links. Can they tell us how much of the fund is in insurance, find the exposure to one borrower, and show where their answer came from? We’d record the first answer they give without help and how long it took."
         },
         {
           "type": "say",
-          "text": "We haven’t run that test yet. One thing I’d watch for is someone finding the right percentage but thinking it applies to the whole fund when it only applies to one industry. That would tell us exactly which label to change before trying again."
+          "text": "One thing I’d watch for is someone finding the right percentage but thinking it applies to the whole fund when it only applies to one industry. That would tell us exactly which label to change before trying again."
         }
       ]
     },
@@ -310,13 +286,13 @@ window.rehearsalProgram = {
         "from": 1,
         "to": 5,
         "speaker": "Louis → Charles → Jason",
-        "when": "Open on 1. Advance on “This fund has about 35 billion dollars” (2), Louis handing to Charles (3), “Here’s what that looks like” (4), then Charles handing to Jason (5)."
+        "when": "Open on 1. Advance on “This fund has about 35 billion dollars” (2), Charles’s “Before we built anything” (3), “Here’s what that looks like” (4), then Jason’s “Then we had to decide” (5)."
       },
       {
         "from": 6,
         "to": 6,
         "speaker": "Jason",
-        "when": "“The screen on the left” → show 6. Hold both screenshots until Jason asks Parum how much healthcare he would count."
+        "when": "“The screen on the left” → show 6. Hold both screenshots until Parum says “bring up healthcare.”"
       },
       {
         "from": 7,
@@ -328,13 +304,13 @@ window.rehearsalProgram = {
         "from": 8,
         "to": 8,
         "speaker": "Peter",
-        "when": "Parum asks “who’s behind that providers number?” Peter starts. “Look it up” → same explorer. Click the providers row, Explore positions in this industry, then search Covetrus. On “the smaller one,” select $33.623m. “Add them together” → return to deck, advance to 8."
+        "when": "Peter starts right after Parum’s “what went into that number.” “Look it up” → same explorer. Click the providers row, Explore positions in this industry, then search Covetrus. On “the smaller one,” select $33.623m. “Add them together” → return to deck, advance to 8."
       },
       {
         "from": 9,
         "to": 9,
         "speaker": "Peter",
-        "when": "“Now look at the dates” → show 9. Peter stays on mic for both dates, then asks Ken whether more loans come due together."
+        "when": "“Now look at the dates” → show 9. Peter stays on mic for both dates. Ken takes over on “That’s one borrower.”"
       },
       {
         "from": 10,
@@ -346,7 +322,7 @@ window.rehearsalProgram = {
         "from": 11,
         "to": 13,
         "speaker": "Ken → Qail",
-        "when": "“That gives me a question” → show 11. When you hand over to Qail, show 12. “We’d start with one fund” → show 13 and hold."
+        "when": "“That gives me a question” → show 11. On Qail’s “That’s what the explorer can do,” show 12. “We’d start with one fund” → show 13 and hold."
       }
     ]
   }
