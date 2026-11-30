@@ -13,7 +13,7 @@ window.rehearsalProgram = {
         },
         {
           "type": "say",
-          "text": "Blue Owl runs a fund that lends to private companies. Buy in, and you own a slice of every loan. Say you already own lots of healthcare stocks. How much more healthcare would this add? Each block is an industry. Bigger means more money. The light blue ones are all healthcare, under three names. Do all three count?"
+          "text": "Blue Owl is kind of like a bank. People give it money, and it lends that money to companies. So if you invest, you own a tiny piece of hundreds of loans. Here’s a simple question: how much of my money goes to healthcare? These light blue boxes are healthcare. So why are there three of them?"
         }
       ]
     },
@@ -26,11 +26,11 @@ window.rehearsalProgram = {
       "parts": [
         {
           "type": "cue",
-          "text": "On “Here’s the whole fund,” Ken advances to slide 2."
+          "text": "On “This fund has about 35 billion dollars,” Ken advances to slide 2."
         },
         {
           "type": "say",
-          "text": "Here’s the whole fund, Blue Owl Credit Income Corp. In its filing for the quarter ended September 30, 2026, it reported just over 35 billion dollars across 31 industries. Each dot is one of 493 positions. The filing lists every one, but you have to find them and add them up yourself. See those two blue dots? Same company, two loans. Peter will come back to them."
+          "text": "Because Blue Owl splits healthcare into three groups, and you have to add them up yourself. That’s the problem. This fund has about 35 billion dollars invested. Every dot is one investment, 493 of them. They’re all in one long report, and to answer a question like mine, you dig through it yourself. See the two dark blue dots? Same company, borrowed twice. Peter will come back to that."
         },
         {
           "type": "handoff",
@@ -310,7 +310,7 @@ window.rehearsalProgram = {
         "from": 1,
         "to": 5,
         "speaker": "Louis → Charles → Jason",
-        "when": "Open on 1. Advance on “Here’s the whole fund” (2), Louis handing to Charles (3), “Here’s what that looks like” (4), then Charles handing to Jason (5)."
+        "when": "Open on 1. Advance on “This fund has about 35 billion dollars” (2), Louis handing to Charles (3), “Here’s what that looks like” (4), then Charles handing to Jason (5)."
       },
       {
         "from": 6,
