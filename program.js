@@ -181,7 +181,7 @@ window.rehearsalProgram = {
         },
         {
           "type": "say",
-          "text": "Now look at the dates. The smaller loan at the top comes due in October 2029. The 160 million dollar loan underneath runs to October 2030. It also has a second lien. If the lenders have to claim the pledged collateral, the first lien gets paid ahead of it. So if I’m explaining this borrower to someone, the detail I’d lead with is that most of our exposure sits in the later loan, behind the first lien."
+          "text": "Now look at the dates. The smaller loan comes due in October 2029. The big 160 million dollar loan runs a year longer, to October 2030. It’s also second in line. If Covetrus went bankrupt, the smaller loan would get paid back first, and the big one would only get what’s left. So most of Blue Owl’s money here is in the riskier loan."
         }
       ]
     },
