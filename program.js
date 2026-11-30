@@ -13,7 +13,7 @@ window.rehearsalProgram = {
         },
         {
           "type": "say",
-          "text": "Say you already own a lot of healthcare stocks. Before you buy this Blue Owl fund, what would you want to know? For me, it’s how much more healthcare I’d be taking on. Look at the light blue blocks. Blue Owl reports them under three different industry names. Which ones count toward my answer?"
+          "text": "Blue Owl runs a fund that lends to private companies. Buy in, and you own a slice of every loan. Say you already own lots of healthcare stocks. How much more healthcare would this add? Each block is an industry. Bigger means more money. The light blue ones are all healthcare, under three names. Do all three count?"
         }
       ]
     },
@@ -26,11 +26,11 @@ window.rehearsalProgram = {
       "parts": [
         {
           "type": "cue",
-          "text": "On “We worked with one fund,” Ken advances to slide 2."
+          "text": "On “Here’s the whole fund,” Ken advances to slide 2."
         },
         {
           "type": "say",
-          "text": "We worked with one fund, Blue Owl Credit Income Corp. It lends money to businesses. In its filing for the quarter ended September 30, 2026, it reported just over 35 billion US dollars in investments across 31 industries. Each dot here is one of the 493 positions we traced. See those two blue dots? They’re two loans to the same company. Peter will come back to them."
+          "text": "Here’s the whole fund, Blue Owl Credit Income Corp. In its filing for the quarter ended September 30, 2026, it reported just over 35 billion dollars across 31 industries. Each dot is one of 493 positions. The filing lists every one, but you have to find them and add them up yourself. See those two blue dots? Same company, two loans. Peter will come back to them."
         },
         {
           "type": "handoff",
@@ -310,7 +310,7 @@ window.rehearsalProgram = {
         "from": 1,
         "to": 5,
         "speaker": "Louis → Charles → Jason",
-        "when": "Open on 1. Advance on “We worked with one fund” (2), Louis handing to Charles (3), “Here’s what that looks like” (4), then Charles handing to Jason (5)."
+        "when": "Open on 1. Advance on “Here’s the whole fund” (2), Louis handing to Charles (3), “Here’s what that looks like” (4), then Charles handing to Jason (5)."
       },
       {
         "from": 6,
