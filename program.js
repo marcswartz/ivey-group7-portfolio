@@ -265,15 +265,15 @@ window.rehearsalProgram = {
       "parts": [
         {
           "type": "cue",
-          "text": "On Qail’s “We’d start with one fund,” Ken advances to slide 13. Hold the closing slide through the end."
+          "text": "On Qail’s “We started with a simple question,” Ken advances to slide 13. Hold the closing slide through the end."
         },
         {
           "type": "say",
-          "text": "We’d start with one fund and one filing. Blue Owl’s investor relations team could check the explorer against that quarter’s numbers. Then advisers could try the insurance question and show us where they got stuck. We’d move to a second fund only if more advisers get the answer right and can point to the source themselves. If the filing works just as well, we’d go back and change the explorer."
+          "text": "We started with a simple question: how much of my money goes to healthcare? One long report made that hard to answer. In a few clicks, we answered it: 26.4%. We found a company that borrowed twice, and 43% of provider debt coming due in the same two years. And every number points back to its page in the filing."
         },
         {
           "type": "say",
-          "text": "We’re asking Blue Owl to run that pilot with its advisers using one OCIC filing. Thanks."
+          "text": "So here’s our ask: one fund, one filing. Blue Owl’s team checks our numbers, and advisers put the explorer to the test. Investors shouldn’t have to take a number on faith. With this, they can check it themselves. Thank you."
         }
       ]
     }
@@ -322,7 +322,7 @@ window.rehearsalProgram = {
         "from": 11,
         "to": 13,
         "speaker": "Ken → Qail",
-        "when": "“That gives me a question” → show 11. On Qail’s “That’s what the explorer can do,” show 12. “We’d start with one fund” → show 13 and hold."
+        "when": "“That gives me a question” → show 11. On Qail’s “That’s what the explorer can do,” show 12. “We started with a simple question” → show 13 and hold."
       }
     ]
   }
